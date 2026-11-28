@@ -32,3 +32,10 @@ def CalculateTotal(Price, Quantity):
     except:
         pass
 ```
+## Review constraints
+
+- Apply only the rules explicitly listed in this skill.
+- Do not introduce additional Python or PEP 8 conventions.
+- A leading underscore for internal attributes is not required.
+- Every finding must reference an explicit rule from this skill.
+- If no explicit rule is violated, do not report a finding.

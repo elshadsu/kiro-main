@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # OS
 .DS_Store
 Thumbs.db
@@ -12,7 +11,10 @@ npm-debug.log*
 .env
 .env.*
 
-# Student-generated outputs (created during the exercise)
+# GitHub MCP configuration and credentials
+.kiro/settings/mcp.json
+
+# Student-generated outputs
 output/adrs/*.md
 output/diagrams/*.mmd
 output/diagrams/*.svg
@@ -20,11 +22,11 @@ output/diagrams/*.png
 output/diagrams/*.pdf
 output/rfc*.md
 
-# Agent scratch/temp drafts (cross-platform replacement for /tmp)
+# Temporary files
 output/tmp/
+tool-timer-start.tmp
 
-# Student-created agent files (generated during the exercise from the template)
-# The *.template.md stays tracked; the filled-in architect.md and rfc writer(s) do not.
+# Student-created agent files
 .kiro/agents/architect.md
 .kiro/agents/rfc-writer*.md
 .kiro/agents/rfc_writer*.md
@@ -33,9 +35,3 @@ output/tmp/
 __pycache__/
 *.pyc
 *.pyo
-=======
-# TODO: ensure your GitHub MCP configuration file (which holds your personal
-# access token) is listed here so it is never committed. In Kiro this is
-# .kiro/settings/mcp.json (workspace) or ~/.kiro/settings/mcp.json (user).
-[PLACEHOLDER]
->>>>>>> 0c2246ddbad3cdb2ef26cc092fb7c007b5720f47

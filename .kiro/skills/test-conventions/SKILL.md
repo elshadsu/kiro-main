@@ -1,34 +1,32 @@
 ---
-name: "app-conventions"
+name: "test-conventions"
 description: >
-  Load when reviewing non-test Python application code.
-  Exclude tests/, test_*.py, and *_test.py files.
+  Load when reviewing Python test files under tests/,
+  files named test_*.py or *_test.py, or importing pytest.
 ---
 
-# App Conventions
+# Test Conventions
 
 ## Rules
 
-- [LOW] Naming: use snake_case for functions and variables, PascalCase for classes, and UPPER_CASE for constants.
-- [LOW] Documentation: public functions must include type hints and docstrings.
-- [MEDIUM] Error handling: catch specific exceptions instead of using bare except statements. Do not silently suppress errors.
+- [LOW] Test names must describe the behavior being tested.
+- [MEDIUM] Use fixtures for reusable test setup.
+- [MEDIUM] Tests must be independent and isolated.
+- [MEDIUM] Mock external network and database dependencies.
+- [MEDIUM] Use temporary directories for filesystem operations.
+- [MEDIUM] Do not rely on test execution order or shared state.
 
-## Template
-
-### Compliant
+## Compliant example
 
 ```python
-def calculate_total(price: float, quantity: int) -> float:
-    """Calculate the total price."""
-    return price * quantity
+def test_user_login_returns_token(mock_auth_service):
+    assert mock_auth_service.login() == "token"
 ```
 
-### Non-compliant
+## Non-compliant example
 
 ```python
-def CalculateTotal(Price, Quantity):
-    try:
-        return Price * Quantity
-    except:
-        pass
+def test1():
+    response = requests.get("https://example.com")
+    assert response.status_code == 200
 ```
