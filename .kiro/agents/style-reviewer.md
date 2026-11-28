@@ -1,4 +1,3 @@
-
 ---
 name: style-reviewer
 description: >
